@@ -20,7 +20,7 @@ O projeto combina desenvolvimento web, design de interfaces, experiência do usu
 
 ## Acesso à aplicação
 
-**Acesse:** [FORM. — Personal Workout](https://lGuilherme-7.github.io/form/)
+**Acesse:** [[FORM. — Personal Workout](https://lGuilherme-7.github.io/form/](https://lguilherme-7.github.io/from/))
 
 <!-- Substitua lGuilherme-7 pelo usuário do GitHub após a publicação. -->
 
