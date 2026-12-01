@@ -1,0 +1,356 @@
+{
+  "ativo": {
+    "cover.push": [
+      "img/push/capa-push-01.jpg",
+      "img/push/capa-push-02.jpg"
+    ],
+    "cover.pull": [
+      "img/pull/capa-pull-01.jpg",
+      "img/pull/capa-pull-02.jpg"
+    ],
+    "cover.legs": [
+      "img/legs/agachamento-01.jpg",
+      "img/legs/agachamento-02.jpg"
+    ],
+    "cover.core": [
+      "img/core/capa-abdomen-01.jpg",
+      "img/core/capa-abdomen-02.jpg"
+    ],
+    "cover.bike": [
+      "img/cardio/bicicleta-01.jpg",
+      "img/cardio/bicicleta-02.jpg",
+      "img/cardio/bicicleta-03.jpg",
+      "img/cardio/bicicleta-04.jpg",
+      "img/cardio/bicicleta-05.jpg"
+    ],
+    "exercise.pushup": [
+      "img/push/flexao-tradicional-01.jpg",
+      "img/push/flexao-tradicional-02.jpg"
+    ],
+    "exercise.press": [
+      "img/push/desenvolvimento-halteres-01.jpg",
+      "img/push/desenvolvimento-halteres-02.jpg"
+    ],
+    "exercise.triceps": [
+      "img/push/triceps-frances-02.jpg",
+      "img/push/triceps-frances-03.jpg"
+    ],
+    "exercise.raises": [
+      "img/push/elevacao-lateral-frontal-02.jpg",
+      "img/push/elevacao-lateral-frontal-03.jpg",
+      "img/push/elevacao-lateral-frontal-04.jpg",
+      "img/push/elevacao-lateral-frontal-05.jpg"
+    ],
+    "exercise.kickback": [
+      "img/push/triceps-coice-01.jpg",
+      "img/push/triceps-coice-02.jpg"
+    ],
+    "exercise.diamond": [
+      "img/push/flexao-diamante-01.jpg",
+      "img/push/flexao-diamante-02.jpg"
+    ],
+    "exercise.row": [
+      "img/pull/costas-barra-02.jpg",
+      "img/pull/costas-barra-03.jpg"
+    ],
+    "exercise.shrug": [
+      "img/pull/encolhimento-barra-01.jpg",
+      "img/pull/encolhimento-barra-02.jpg"
+    ],
+    "exercise.curl": [
+      "img/pull/rosca-direta-barra-01.jpg",
+      "img/pull/rosca-direta-barra-02.jpg"
+    ],
+    "exercise.altcurl": [
+      "img/pull/rosca-alternada-02.jpg",
+      "img/pull/rosca-alternada-03.jpg"
+    ],
+    "exercise.reverse": [
+      "img/pull/rosca-inversa-01.jpg",
+      "img/pull/rosca-inversa-02.jpg"
+    ],
+    "exercise.squat": [
+      "img/legs/agachamento-01.jpg",
+      "img/legs/agachamento-02.jpg"
+    ],
+    "exercise.lunge": [
+      "img/legs/afundo-01.jpg",
+      "img/legs/afundo-02.jpg"
+    ],
+    "exercise.calf": [
+      "img/legs/panturrilha-01.jpg",
+      "img/legs/panturrilha-02.jpg"
+    ],
+    "exercise.russian": [
+      "img/core/abdominal-russo-01.jpg",
+      "img/core/abdominal-russo-02.jpg"
+    ],
+    "exercise.crunch": [
+      "img/core/abdominal-supra-02.jpg",
+      "img/core/abdominal-supra-03.jpg"
+    ],
+    "exercise.plank": [
+      "img/core/prancha-01.jpg",
+      "img/core/prancha-02.jpg"
+    ],
+    "cover.done": [
+      "img/conclusao/treino-concluido-01.jpg",
+      "img/conclusao/treino-concluido-02.jpg"
+    ],
+    "cover.recovery": [
+      "img/recovery/descanso-01.jpg",
+      "img/recovery/descanso-02.jpg"
+    ],
+    "exercise.single-row": [
+      "img/pull/remada-unilateral-01.webp"
+    ],
+    "exercise.pullover": [
+      "img/pull/pullover-solo-01.jpg",
+      "img/pull/pullover-solo-02.jpg"
+    ]
+  },
+  "local": [],
+  "candidatos": [
+    {
+      "key": "exercise.pushup",
+      "path": "img/push/flexao-tradicional-02.jpg",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/0.jpg",
+      "status": "candidato; verificar técnica e licença antes de publicar"
+    },
+    {
+      "key": "exercise.press",
+      "path": "img/push/desenvolvimento-halteres-02.jpg",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Press/0.jpg",
+      "status": "candidato; verificar técnica e licença antes de publicar"
+    },
+    {
+      "key": "exercise.triceps",
+      "path": "img/push/triceps-frances-02.jpg",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_One-Arm_Triceps_Extension/0.jpg",
+      "status": "candidato; verificar técnica e licença antes de publicar"
+    },
+    {
+      "key": "exercise.diamond",
+      "path": "img/push/flexao-diamante-02.jpg",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Push-Ups_-_Close_Triceps_Position/0.jpg",
+      "status": "candidato; verificar técnica e licença antes de publicar"
+    },
+    {
+      "key": "exercise.row",
+      "path": "img/pull/costas-barra-02.jpg",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Barbell_Row/0.jpg",
+      "status": "candidato; verificar técnica e licença antes de publicar"
+    },
+    {
+      "key": "exercise.shrug",
+      "path": "img/pull/encolhimento-barra-02.jpg",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Shrug/0.jpg",
+      "status": "candidato; verificar técnica e licença antes de publicar"
+    },
+    {
+      "key": "exercise.curl",
+      "path": "img/pull/rosca-direta-barra-02.jpg",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Curl/0.jpg",
+      "status": "candidato; verificar técnica e licença antes de publicar"
+    },
+    {
+      "key": "exercise.altcurl",
+      "path": "img/pull/rosca-alternada-02.jpg",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Alternate_Bicep_Curl/0.jpg",
+      "status": "candidato; verificar técnica e licença antes de publicar"
+    },
+    {
+      "key": "exercise.reverse",
+      "path": "img/pull/rosca-inversa-02.jpg",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Barbell_Curl/0.jpg",
+      "status": "candidato; verificar técnica e licença antes de publicar"
+    },
+    {
+      "key": "exercise.squat",
+      "path": "img/legs/agachamento-02.jpg",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/0.jpg",
+      "status": "candidato; verificar técnica e licença antes de publicar"
+    },
+    {
+      "key": "exercise.russian",
+      "path": "img/core/abdominal-russo-02.jpg",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Russian_Twist/0.jpg",
+      "status": "candidato; verificar técnica e licença antes de publicar"
+    },
+    {
+      "key": "exercise.crunch",
+      "path": "img/core/abdominal-supra-02.jpg",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Crunches/0.jpg",
+      "status": "candidato; verificar técnica e licença antes de publicar"
+    },
+    {
+      "key": "exercise.plank",
+      "path": "img/core/prancha-02.jpg",
+      "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/0.jpg",
+      "status": "candidato; verificar técnica e licença antes de publicar"
+    },
+    {
+      "key": "cover.bike",
+      "path": "img/cardio/bicicleta-01.jpg",
+      "sourcePage": "https://www.pexels.com/photo/man-on-a-stationary-bicycle-13896070/",
+      "status": "candidato; verificar licença, fotografia e movimento"
+    },
+    {
+      "key": "cover.bike",
+      "path": "img/cardio/bicicleta-02.jpg",
+      "sourcePage": "https://www.pexels.com/photo/man-on-an-exercise-bike-at-the-gym-4162580/",
+      "status": "candidato; verificar licença, fotografia e movimento"
+    },
+    {
+      "key": "cover.bike",
+      "path": "img/cardio/bicicleta-03.jpg",
+      "sourcePage": "https://www.pexels.com/photo/a-man-exercising-on-a-stationary-bicycle-at-the-gym-19254708/",
+      "status": "candidato; verificar licença, fotografia e movimento"
+    },
+    {
+      "key": "cover.bike",
+      "path": "img/cardio/bicicleta-04.jpg",
+      "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-a-man-working-out-6388974/",
+      "status": "candidato; verificar licença, fotografia e movimento"
+    },
+    {
+      "key": "cover.bike",
+      "path": "img/cardio/bicicleta-05.jpg",
+      "sourcePage": "https://www.pexels.com/photo/a-man-exercising-on-a-bicycle-at-the-gym-27821335/",
+      "status": "candidato; verificar licença, fotografia e movimento"
+    }
+  ],
+  "missing": [],
+  "categorias": {
+    "cover.push": {
+      "prefixo": "img/push/capa-push",
+      "referencia": "https://www.pexels.com/search/man%20pushup%20gym%20dark%20editorial/",
+      "meta": 5
+    },
+    "cover.pull": {
+      "prefixo": "img/pull/capa-pull",
+      "referencia": "https://www.pexels.com/search/man%20bent%20over%20barbell%20row%20dark%20gym/",
+      "meta": 5
+    },
+    "cover.legs": {
+      "prefixo": "img/legs/capa-pernas",
+      "referencia": "https://www.pexels.com/search/man%20squat%20dark%20gym/",
+      "meta": 5
+    },
+    "cover.core": {
+      "prefixo": "img/core/capa-abdomen",
+      "referencia": "https://www.pexels.com/search/man%20abdominal%20crunch%20gym%20dark/",
+      "meta": 5
+    },
+    "cover.bike": {
+      "prefixo": "img/cardio/bicicleta",
+      "referencia": "https://www.pexels.com/search/man%20stationary%20exercise%20bike%20dark%20gym/",
+      "meta": 5
+    },
+    "cover.done": {
+      "prefixo": "img/conclusao/treino-concluido",
+      "referencia": "https://www.pexels.com/search/tired%20man%20resting%20gym%20after%20workout/",
+      "meta": 5
+    },
+    "cover.recovery": {
+      "prefixo": "img/recovery/descanso",
+      "referencia": "https://www.pexels.com/search/athlete%20resting%20gym/",
+      "meta": 2
+    },
+    "exercise.pushup": {
+      "prefixo": "img/push/flexao-tradicional",
+      "referencia": "https://www.google.com/search?tbm=isch&q=Flex%C3%A3o%20tradicional%20exercise",
+      "meta": 3
+    },
+    "exercise.press": {
+      "prefixo": "img/push/desenvolvimento-halteres",
+      "referencia": "https://www.google.com/search?tbm=isch&q=Desenvolvimento%20com%20halteres%20exercise",
+      "meta": 3
+    },
+    "exercise.triceps": {
+      "prefixo": "img/push/triceps-frances",
+      "referencia": "https://www.google.com/search?tbm=isch&q=standing%20overhead%20dumbbell%20triceps%20extension",
+      "meta": 3
+    },
+    "exercise.raises": {
+      "prefixo": "img/push/elevacao-lateral-frontal",
+      "referencia": "https://www.google.com/search?tbm=isch&q=Eleva%C3%A7%C3%A3o%20lateral%20%2B%20frontal%20exercise",
+      "meta": 3
+    },
+    "exercise.kickback": {
+      "prefixo": "img/push/triceps-coice",
+      "referencia": "https://www.google.com/search?tbm=isch&q=Tr%C3%ADceps%20coice%20exercise",
+      "meta": 3
+    },
+    "exercise.diamond": {
+      "prefixo": "img/push/flexao-diamante",
+      "referencia": "https://www.google.com/search?tbm=isch&q=Flex%C3%A3o%20diamante%20exercise",
+      "meta": 3
+    },
+    "exercise.row": {
+      "prefixo": "img/pull/costas-barra",
+      "referencia": "https://www.google.com/search?tbm=isch&q=Remada%20curvada%20com%20barra%20exercise",
+      "meta": 3
+    },
+    "exercise.single-row": {
+      "prefixo": "img/pull/remada-unilateral",
+      "referencia": "https://www.google.com/search?tbm=isch&q=standing%20one%20arm%20dumbbell%20row%20no%20bench%20hand%20on%20thigh",
+      "meta": 3
+    },
+    "exercise.pullover": {
+      "prefixo": "img/pull/pullover-solo",
+      "referencia": "https://www.google.com/search?tbm=isch&q=floor%20dumbbell%20pullover%20no%20bench",
+      "meta": 3
+    },
+    "exercise.shrug": {
+      "prefixo": "img/pull/encolhimento-barra",
+      "referencia": "https://www.google.com/search?tbm=isch&q=Encolhimento%20com%20barra%20exercise",
+      "meta": 3
+    },
+    "exercise.curl": {
+      "prefixo": "img/pull/rosca-direta-barra",
+      "referencia": "https://www.google.com/search?tbm=isch&q=Rosca%20direta%20com%20barra%20exercise",
+      "meta": 3
+    },
+    "exercise.altcurl": {
+      "prefixo": "img/pull/rosca-alternada",
+      "referencia": "https://www.google.com/search?tbm=isch&q=Rosca%20alternada%20com%20halteres%20exercise",
+      "meta": 3
+    },
+    "exercise.reverse": {
+      "prefixo": "img/pull/rosca-inversa",
+      "referencia": "https://www.google.com/search?tbm=isch&q=Rosca%20inversa%20exercise",
+      "meta": 3
+    },
+    "exercise.squat": {
+      "prefixo": "img/legs/agachamento",
+      "referencia": "https://www.google.com/search?tbm=isch&q=Agachamento%20exercise",
+      "meta": 3
+    },
+    "exercise.lunge": {
+      "prefixo": "img/legs/afundo",
+      "referencia": "https://www.google.com/search?tbm=isch&q=bodyweight%20lunge%20man",
+      "meta": 3
+    },
+    "exercise.calf": {
+      "prefixo": "img/legs/panturrilha",
+      "referencia": "https://www.google.com/search?tbm=isch&q=standing%20bodyweight%20calf%20raise",
+      "meta": 3
+    },
+    "exercise.russian": {
+      "prefixo": "img/core/abdominal-russo",
+      "referencia": "https://www.google.com/search?tbm=isch&q=Abdominal%20russo%20exercise",
+      "meta": 3
+    },
+    "exercise.crunch": {
+      "prefixo": "img/core/abdominal-supra",
+      "referencia": "https://www.google.com/search?tbm=isch&q=Abdominal%20supra%20exercise",
+      "meta": 3
+    },
+    "exercise.plank": {
+      "prefixo": "img/core/prancha",
+      "referencia": "https://www.google.com/search?tbm=isch&q=Prancha%20exercise",
+      "meta": 3
+    }
+  }
+}

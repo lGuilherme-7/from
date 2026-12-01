@@ -1,0 +1,352 @@
+[
+  {
+    "key": "cover.legs",
+    "path": "img/legs/capa-pernas-03.jpg",
+    "source": "https://www.pexels.com/photo/20240046/",
+    "credit": "Pexels — verificar autor na fonte",
+    "sha256": "094fe894ae90d02ad7f7c80e2f0b86e1cd73133915ad3eed07c9aeb6471cf85e"
+  },
+  {
+    "key": "cover.legs",
+    "path": "img/legs/capa-pernas-04.jpg",
+    "source": "https://www.pexels.com/photo/5327530/",
+    "credit": "Pexels — verificar autor na fonte",
+    "sha256": "1f183443df552f886cff3f843ca137eb8de2ce853582c2a4f769c6eb722b96ab"
+  },
+  {
+    "key": "cover.bike",
+    "path": "img/cardio/bicicleta-01.jpg",
+    "source": "https://www.pexels.com/photo/13896070/",
+    "credit": "Pexels — verificar autor na fonte",
+    "sha256": "71d5a710bb425232aa95e47d756ea8ffa5f627cb8c67771fca326e8f656568fa"
+  },
+  {
+    "key": "cover.bike",
+    "path": "img/cardio/bicicleta-02.jpg",
+    "source": "https://www.pexels.com/photo/4162580/",
+    "credit": "Pexels — verificar autor na fonte",
+    "sha256": "41cc42184ad32aa180aa99d4c5f8b4b5f38193c8227e3a2cce8b36f8f5204c2a"
+  },
+  {
+    "key": "cover.bike",
+    "path": "img/cardio/bicicleta-03.jpg",
+    "source": "https://www.pexels.com/photo/19254708/",
+    "credit": "Pexels — verificar autor na fonte",
+    "sha256": "24aa09bd8abf3ebd386f541d37aad90567f3a450a9989703be574f983033cc76"
+  },
+  {
+    "key": "cover.bike",
+    "path": "img/cardio/bicicleta-04.jpg",
+    "source": "https://www.pexels.com/photo/6388974/",
+    "credit": "Pexels — verificar autor na fonte",
+    "sha256": "f05c43d8f9f91f409df86a6eb8f37bab27f8e7923f47976ca63cbebb751f902e"
+  },
+  {
+    "key": "cover.bike",
+    "path": "img/cardio/bicicleta-05.jpg",
+    "source": "https://www.pexels.com/photo/27821335/",
+    "credit": "Pexels — verificar autor na fonte",
+    "sha256": "024e80a230e14c643876c62e0e719f4fd1886b49d0a2896796e9abec83cc608c"
+  },
+  {
+    "key": "exercise.pushup",
+    "path": "img/push/flexao-tradicional-01.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "8e6757ae0dc1d50a30f0ea67cdb330994947716a106451860cf7362bcd15f9f4"
+  },
+  {
+    "key": "exercise.pushup",
+    "path": "img/push/flexao-tradicional-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "e835d50facea325828d7a3700185a0d8ba9f908db3f033334f81a6f85f774f27"
+  },
+  {
+    "key": "exercise.press",
+    "path": "img/push/desenvolvimento-halteres-01.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Press/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "db1ff8c6dc877a840884f8a3202eba2be7a3f14ab95065f5f18dff50c4208423"
+  },
+  {
+    "key": "exercise.press",
+    "path": "img/push/desenvolvimento-halteres-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Press/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "fe28bcdd4d76ece161141a80f79c8a18e480c262d2dec80b4beafc4720027ea8"
+  },
+  {
+    "key": "exercise.triceps",
+    "path": "img/push/triceps-frances-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_One-Arm_Triceps_Extension/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "6ea82cfd76fc41fccc19d335875ff29877b05f768af09951ac17d86c723bbd9a"
+  },
+  {
+    "key": "exercise.triceps",
+    "path": "img/push/triceps-frances-03.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_One-Arm_Triceps_Extension/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "5fe5cbcc718339a2ff6b7e203e57999a8db865507c7dc8385368a1f271289c60"
+  },
+  {
+    "key": "exercise.raises",
+    "path": "img/push/elevacao-lateral-frontal-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Lateral_Raise/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "aa1982c367ea9151ee7769ac1f9f8795209db94a6eb85f7d51a7033886fb7ebc"
+  },
+  {
+    "key": "exercise.raises",
+    "path": "img/push/elevacao-lateral-frontal-03.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Lateral_Raise/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "9210e0fb0202c306026d45a55703aaec89b3bef7aafeb7791aa1d06adcf58ab3"
+  },
+  {
+    "key": "exercise.raises",
+    "path": "img/push/elevacao-lateral-frontal-04.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Dumbbell_Raise/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "0b12ff0413688bed00bc39c2e7af118c6cf13877f1eb49983a961a64ae487a6b"
+  },
+  {
+    "key": "exercise.raises",
+    "path": "img/push/elevacao-lateral-frontal-05.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Dumbbell_Raise/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "17e600ed721cc2a6c20c5d5e43a00b2959661574ab84afa4db655891d36736dc"
+  },
+  {
+    "key": "exercise.kickback",
+    "path": "img/push/triceps-coice-01.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "7f2785e59c8b17357dfa94a2f5907ecf28142429a725df8c24f4c55556122c2a"
+  },
+  {
+    "key": "exercise.kickback",
+    "path": "img/push/triceps-coice-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "4a1611e40ace12bc39d59e74a7e86f8b476681e1b91e281e279cd43e90953ec2"
+  },
+  {
+    "key": "exercise.diamond",
+    "path": "img/push/flexao-diamante-01.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Push-Ups_-_Close_Triceps_Position/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "4610f4700cee0498f7948287153dbd94b408b4d3a7d99caaecabe08d72db4675"
+  },
+  {
+    "key": "exercise.diamond",
+    "path": "img/push/flexao-diamante-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Push-Ups_-_Close_Triceps_Position/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "eb8bddbbe2c7bb58a1b3324e844af3fac1f695514c52ba712a97a823ac8a9ca0"
+  },
+  {
+    "key": "exercise.row",
+    "path": "img/pull/costas-barra-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Barbell_Row/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "09abbeb2fca7006d0e072bdc802158b34acf7923bd3069bb835951e49a95de41"
+  },
+  {
+    "key": "exercise.row",
+    "path": "img/pull/costas-barra-03.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Barbell_Row/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "3c323601573df29cc9c6343765e0d21e7cd99a2dc830105099ac95ecba2cea72"
+  },
+  {
+    "key": "exercise.shrug",
+    "path": "img/pull/encolhimento-barra-01.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Shrug/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "3ab3561fcb372ee7c92be8974c6fc2f9488a15bcfe2b40f261ff4531a9fe4e83"
+  },
+  {
+    "key": "exercise.shrug",
+    "path": "img/pull/encolhimento-barra-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Shrug/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "0ada57b816f6994399fce6a6b80d194bcafd0976b4006b255383432b99fe7ee7"
+  },
+  {
+    "key": "exercise.curl",
+    "path": "img/pull/rosca-direta-barra-01.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Curl/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "eb409ec1cced4d85c91c41920e66d8b2f0e4736dee43c01eab953fdcbeace673"
+  },
+  {
+    "key": "exercise.curl",
+    "path": "img/pull/rosca-direta-barra-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Curl/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "27474187c68680520d3c6dbd3a452bb11f1e77b5474d9143517f43d02f5d8c0e"
+  },
+  {
+    "key": "exercise.altcurl",
+    "path": "img/pull/rosca-alternada-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Alternate_Bicep_Curl/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "c5ba13ac557289b65f31ce8508b498c4455ab7b8d34f034de469c8c6e02a2838"
+  },
+  {
+    "key": "exercise.altcurl",
+    "path": "img/pull/rosca-alternada-03.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Alternate_Bicep_Curl/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "c66302e68c51b5c9d3f8a8c198b58697c590ad61b0fa14c1153e7ecd6e79eb53"
+  },
+  {
+    "key": "exercise.reverse",
+    "path": "img/pull/rosca-inversa-01.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Barbell_Curl/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "6ffb82c647f8792d5bf53610c8810018768bf8502a40d0c7f38078e9e10e9423"
+  },
+  {
+    "key": "exercise.reverse",
+    "path": "img/pull/rosca-inversa-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Barbell_Curl/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "964522e8c943e0a248afccf9792dc16df581847e82583c5436733effde2e3469"
+  },
+  {
+    "key": "exercise.squat",
+    "path": "img/legs/agachamento-01.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "85715b9b75afe568ef7cb1863005be532a2457bf7e340802da0cd5cc06914b62"
+  },
+  {
+    "key": "exercise.squat",
+    "path": "img/legs/agachamento-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "3fa6886632674f02308cdee53ce32649fd648774701fbd20ee280d63be40e5a4"
+  },
+  {
+    "key": "exercise.lunge",
+    "path": "img/legs/afundo-01.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lunges/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "ab3d56b0b44e82d189dfd88de2838220445cb245fae8a0f1586daa67355604d4"
+  },
+  {
+    "key": "exercise.lunge",
+    "path": "img/legs/afundo-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lunges/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "138a08303cb955b1f4867cf6eaeab1664c32079dcbd7fac871eccf7d9597d671"
+  },
+  {
+    "key": "exercise.calf",
+    "path": "img/legs/panturrilha-01.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Calf_Raise/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "5e120471e335e58248af0202c3720a6f7c7f822566c785d0e43122d17da94aa7"
+  },
+  {
+    "key": "exercise.calf",
+    "path": "img/legs/panturrilha-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Calf_Raise/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "9102c567e60b12ce944e4ce3177caad918a13ca0fe1c1be15f099f89369aa100"
+  },
+  {
+    "key": "exercise.russian",
+    "path": "img/core/abdominal-russo-01.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Russian_Twist/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "e82f47fe7f7f9ba5c75e56b751d357f6e78eb3a5adba4da3aef8df44dfa7234f"
+  },
+  {
+    "key": "exercise.russian",
+    "path": "img/core/abdominal-russo-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Russian_Twist/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "7942e01c08ff47f71deea024bd6ed8d4766818d58229547770f22988b03c8da6"
+  },
+  {
+    "key": "exercise.crunch",
+    "path": "img/core/abdominal-supra-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Crunches/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "8b424d42b3196b9b6fdd70c86db60ba6fdae7a337710e8c01c278a6ea5c4220a"
+  },
+  {
+    "key": "exercise.crunch",
+    "path": "img/core/abdominal-supra-03.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Crunches/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "84df8957fcc20c051475a2d28fedb0c1a3b3e63b00913ae4acec1ed0dc150d22"
+  },
+  {
+    "key": "exercise.plank",
+    "path": "img/core/prancha-01.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/0.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "7a6545152b4c918a84b7e0fd2c3c7d10d571f8fbda8e4459354eb24059ff245d"
+  },
+  {
+    "key": "exercise.plank",
+    "path": "img/core/prancha-02.jpg",
+    "source": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/1.jpg",
+    "credit": "Free Exercise DB",
+    "sha256": "7f6b690f7594dfab002fb27d36f8247957171b08d19020f24208afd4d5186043"
+  },
+  {
+    "key": "cover.done",
+    "path": "img/conclusao/treino-concluido-01.jpg",
+    "source": "https://www.pexels.com/photo/30165251/",
+    "credit": "Pexels — verificar autor na fonte",
+    "sha256": "66a533d6a39eff1a9e980944b1b98e3a2678cb4f18b04499f0a6a0d5d05cfc94"
+  },
+  {
+    "key": "cover.done",
+    "path": "img/conclusao/treino-concluido-02.jpg",
+    "source": "https://www.pexels.com/photo/8170745/",
+    "credit": "Pexels — verificar autor na fonte",
+    "sha256": "c6f81787693d4549c2c616057462ad7f9fa00cef8401a7bd17bb75564841489d"
+  },
+  {
+    "key": "cover.recovery",
+    "path": "img/recovery/descanso-01.jpg",
+    "source": "https://www.pexels.com/photo/20379125/",
+    "credit": "Pexels — verificar autor na fonte",
+    "sha256": "48dfc5f3bf4d09d2dd9e388dcd6abc14e1bfebd46dd97332c34aed7f05872cb0"
+  },
+  {
+    "key": "cover.recovery",
+    "path": "img/recovery/descanso-02.jpg",
+    "source": "https://www.pexels.com/photo/38755288/",
+    "credit": "Pexels — verificar autor na fonte",
+    "sha256": "08fa162c2e95f3fc7942ed83a3cc856513a01fe3aeaebbf8cc1b3f81ecb074cb"
+  },
+  {
+    "key": "exercise.single-row",
+    "path": "img/pull/remada-unilateral-01.webp",
+    "source": "https://i.vimeocdn.com/video/1160310924-80bd2ba88bfc65371d362db7cb5a4c723d7112ce1083e9066d9cd1c3d1835a6b-d?f=webp",
+    "credit": "Importação manual — conferir direitos",
+    "sha256": "4dc8f392adb840c415a779f1421ed27b887ba041f3975b277d5c27c623519f14"
+  },
+  {
+    "key": "exercise.pullover",
+    "path": "img/pull/pullover-solo-01.jpg",
+    "source": "https://s3assets.skimble.com/assets/2478587/image_full.jpg",
+    "credit": "Importação manual — conferir direitos",
+    "sha256": "b2e05b7053e476e507c4351e12c9d6eec041850199601143dcd34b5374275a64"
+  },
+  {
+    "key": "exercise.pullover",
+    "path": "img/pull/pullover-solo-02.jpg",
+    "source": "https://s3assets.skimble.com/assets/2478595/image_iphone.jpg",
+    "credit": "Importação manual — conferir direitos",
+    "sha256": "04f662b2017700e82eb6eff6d0a56d38794e5b83d03c37ebff332cba68325f7e"
+  }
+]
