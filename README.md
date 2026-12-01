@@ -20,7 +20,7 @@ O projeto combina desenvolvimento web, design de interfaces, experiência do usu
 
 ## Acesso à aplicação
 
-**Acesse:** [FORM. — Personal Workout](https://lGuilherme-7.github.io/form/)
+**Acesse:** [FORM. — Personal Workout](https://lGuilherme-7.github.io/from/)
 
 <!-- Substitua lGuilherme-7 pelo usuário do GitHub após a publicação. -->
 
@@ -162,13 +162,13 @@ Os direitos das fotografias pertencem aos respectivos autores e estão sujeitos 
 Clone o repositório:
 
 ```bash
-git clone https://github.com/lGuilherme-7/form.git
+git clone https://github.com/lGuilherme-7/from.git
 ```
 
 Acesse o diretório:
 
 ```bash
-cd form
+cd from
 ```
 
 Abra o arquivo `index.html` diretamente no navegador.
@@ -209,6 +209,22 @@ Além de atender a uma necessidade pessoal, o desenvolvimento do FORM. proporcio
 - Design de interfaces e experiência do usuário.
 - Testes funcionais.
 - Organização e manutenção de código.
+
+## Progressive Web App (PWA)
+
+O FORM. pode ser instalado sem alterar o layout: no Safari do iOS, use **Compartilhar > Adicionar à Tela de Início**; no Chrome para Android, use a opção de instalar ou adicionar à tela inicial oferecida pelo navegador. A disponibilidade varia por navegador e sistema.
+
+O manifesto usa os ícones locais do FORM. e o aplicativo abre em modo independente quando a instalação é aceita. Após a primeira visita online, o Service Worker prepara o shell da aplicação e as fotografias usadas pelos sete dias para uso offline. A preparação pode falhar por falta de rede ou de armazenamento; nesse caso, o aplicativo permanece utilizável online e não deve ser considerado disponível offline até uma visita online bem-sucedida.
+
+Em uma publicação nova, o cache atualizado é adotado com segurança na próxima abertura, sem limpar preferências locais ou interromper um treino em andamento. O projeto permanece compatível com GitHub Pages em `main` e `/(root)`; os caminhos são relativos para funcionar também em `/from/`.
+
+## Estrutura PWA
+
+```text
+manifest.json          Metadados de instalação e ícones Android
+sw.js                  Pré-cache do shell e das fotografias usadas pelo app
+img/favicon/           SVG original e PNGs para instalação
+```
 
 ## Privacidade
 

@@ -1084,3 +1084,13 @@ setInterval(() => {
     if (view === 'home' && !session && homeDate !== dateKey() && !modal) home()
 }, 30000);
 requestAnimationFrame(home);
+
+// Em file:// o Service Worker não é suportado; em HTTP(S) seguro ele é opcional
+// e não bloqueia a abertura do treino.
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js').catch(() => {
+            // O app continua utilizável online caso o cache não possa ser preparado.
+        });
+    });
+}
